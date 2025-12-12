@@ -1,0 +1,6 @@
+{
+  "Username": "john",
+  "Role": "arn:aws:iam::123456789012:role/SFTPUserRole",
+  "HomeDirectory": "/bucket/home/john",
+  "Policy": "{ }"
+}
